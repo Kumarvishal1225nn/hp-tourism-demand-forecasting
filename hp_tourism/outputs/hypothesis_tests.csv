@@ -1,0 +1,5 @@
+hypothesis,test,statistic,p_value,why this test,decision
+H1: speed differs by weather,Kruskal-Wallis,"H = 6,561",0.0,"Non-normal speeds, 5 groups",Reject H0
+H2: weekend congestion > weekday,Mann-Whitney U (one-sided),medians 46.4 vs 37.5,0.0,Two independent groups,Reject H0
+H3: accident rate depends on road type,Chi-square,"χ² = 2.7, df = 2",0.25809921725156726,Categorical × binary,Fail to reject H0
+H4: accidents rise with risk-score quartile,Chi-square,"χ² = 219.1; rates 0.24%, 0.35%, 0.68%, 1.18%",3.131954647926897e-47,Validates the risk score,Reject H0

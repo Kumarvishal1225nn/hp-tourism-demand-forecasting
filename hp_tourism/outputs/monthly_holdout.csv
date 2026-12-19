@@ -1,0 +1,4 @@
+,MAPE % (Jul-Dec 2024)
+Seasonal naive (+ growth),25.0
+"SARIMA(0,0,0)(0,1,0)12 + drift",25.0
+Harmonic regression + flood intervention,26.7

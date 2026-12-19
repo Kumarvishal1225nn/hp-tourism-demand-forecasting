@@ -1,0 +1,13 @@
+district,population,infrastructure_score,road_density_km_per_100sqkm,trauma_centres
+Kullu,437000,59.0,61.5,4
+Shimla,814000,67.9,90.2,8
+Solan,580000,79.0,79.7,6
+Kangra,1510000,66.2,92.0,12
+Mandi,999000,49.8,84.6,5
+Chamba,519000,52.6,66.2,2
+Lahaul & Spiti,32000,22.8,58.1,1
+Sirmaur,530000,51.7,85.7,4
+Bilaspur,382000,61.3,88.9,3
+Una,521000,74.1,93.6,5
+Kinnaur,84000,34.4,40.0,2
+Hamirpur,454000,72.9,105.8,3

@@ -1,0 +1,289 @@
+district,year,month,segment_name
+Bilaspur,2023,1,Pilgrimage plains
+Bilaspur,2023,2,Pilgrimage plains
+Bilaspur,2023,3,Pilgrimage plains
+Bilaspur,2023,4,Pilgrimage plains
+Bilaspur,2023,5,Pilgrimage plains
+Bilaspur,2023,6,Pilgrimage plains
+Bilaspur,2023,7,Bad-weather low season
+Bilaspur,2023,8,Bad-weather low season
+Bilaspur,2023,9,Pilgrimage plains
+Bilaspur,2023,10,Pilgrimage plains
+Bilaspur,2023,11,Pilgrimage plains
+Bilaspur,2023,12,Pilgrimage plains
+Bilaspur,2024,1,Pilgrimage plains
+Bilaspur,2024,2,Pilgrimage plains
+Bilaspur,2024,3,Pilgrimage plains
+Bilaspur,2024,4,Pilgrimage plains
+Bilaspur,2024,5,Pilgrimage plains
+Bilaspur,2024,6,Pilgrimage plains
+Bilaspur,2024,7,Pilgrimage plains
+Bilaspur,2024,8,Pilgrimage plains
+Bilaspur,2024,9,Pilgrimage plains
+Bilaspur,2024,10,Pilgrimage plains
+Bilaspur,2024,11,Pilgrimage plains
+Bilaspur,2024,12,Pilgrimage plains
+Chamba,2023,1,Bad-weather low season
+Chamba,2023,2,Peak-season congestion
+Chamba,2023,3,Peak-season congestion
+Chamba,2023,4,Peak-season congestion
+Chamba,2023,5,Peak-season congestion
+Chamba,2023,6,Peak-season congestion
+Chamba,2023,7,Bad-weather low season
+Chamba,2023,8,Bad-weather low season
+Chamba,2023,9,Bad-weather low season
+Chamba,2023,10,Peak-season congestion
+Chamba,2023,11,Peak-season congestion
+Chamba,2023,12,Peak-season congestion
+Chamba,2024,1,Peak-season congestion
+Chamba,2024,2,Peak-season congestion
+Chamba,2024,3,Peak-season congestion
+Chamba,2024,4,Peak-season congestion
+Chamba,2024,5,Peak-season congestion
+Chamba,2024,6,Peak-season congestion
+Chamba,2024,7,Bad-weather low season
+Chamba,2024,8,Bad-weather low season
+Chamba,2024,9,Peak-season congestion
+Chamba,2024,10,Peak-season congestion
+Chamba,2024,11,Peak-season congestion
+Chamba,2024,12,Peak-season congestion
+Hamirpur,2023,1,Pilgrimage plains
+Hamirpur,2023,2,Pilgrimage plains
+Hamirpur,2023,3,Pilgrimage plains
+Hamirpur,2023,4,Pilgrimage plains
+Hamirpur,2023,5,Pilgrimage plains
+Hamirpur,2023,6,Pilgrimage plains
+Hamirpur,2023,7,Pilgrimage plains
+Hamirpur,2023,8,Pilgrimage plains
+Hamirpur,2023,9,Pilgrimage plains
+Hamirpur,2023,10,Pilgrimage plains
+Hamirpur,2023,11,Pilgrimage plains
+Hamirpur,2023,12,Pilgrimage plains
+Hamirpur,2024,1,Pilgrimage plains
+Hamirpur,2024,2,Pilgrimage plains
+Hamirpur,2024,3,Pilgrimage plains
+Hamirpur,2024,4,Pilgrimage plains
+Hamirpur,2024,5,Pilgrimage plains
+Hamirpur,2024,6,Pilgrimage plains
+Hamirpur,2024,7,Bad-weather low season
+Hamirpur,2024,8,Pilgrimage plains
+Hamirpur,2024,9,Pilgrimage plains
+Hamirpur,2024,10,Pilgrimage plains
+Hamirpur,2024,11,Pilgrimage plains
+Hamirpur,2024,12,Pilgrimage plains
+Kangra,2023,1,Peak-season congestion
+Kangra,2023,2,Peak-season congestion
+Kangra,2023,3,Peak-season congestion
+Kangra,2023,4,Peak-season congestion
+Kangra,2023,5,Peak-season congestion
+Kangra,2023,6,Peak-season congestion
+Kangra,2023,7,Bad-weather low season
+Kangra,2023,8,Bad-weather low season
+Kangra,2023,9,Peak-season congestion
+Kangra,2023,10,Peak-season congestion
+Kangra,2023,11,Peak-season congestion
+Kangra,2023,12,Peak-season congestion
+Kangra,2024,1,Peak-season congestion
+Kangra,2024,2,Peak-season congestion
+Kangra,2024,3,Peak-season congestion
+Kangra,2024,4,Peak-season congestion
+Kangra,2024,5,Peak-season congestion
+Kangra,2024,6,Peak-season congestion
+Kangra,2024,7,Peak-season congestion
+Kangra,2024,8,Peak-season congestion
+Kangra,2024,9,Peak-season congestion
+Kangra,2024,10,Peak-season congestion
+Kangra,2024,11,Peak-season congestion
+Kangra,2024,12,Peak-season congestion
+Kinnaur,2023,1,Bad-weather low season
+Kinnaur,2023,2,Bad-weather low season
+Kinnaur,2023,3,Bad-weather low season
+Kinnaur,2023,4,"High-altitude, high-risk"
+Kinnaur,2023,5,"High-altitude, high-risk"
+Kinnaur,2023,6,"High-altitude, high-risk"
+Kinnaur,2023,7,Bad-weather low season
+Kinnaur,2023,8,Bad-weather low season
+Kinnaur,2023,9,"High-altitude, high-risk"
+Kinnaur,2023,10,"High-altitude, high-risk"
+Kinnaur,2023,11,Bad-weather low season
+Kinnaur,2023,12,Bad-weather low season
+Kinnaur,2024,1,Bad-weather low season
+Kinnaur,2024,2,Bad-weather low season
+Kinnaur,2024,3,Bad-weather low season
+Kinnaur,2024,4,"High-altitude, high-risk"
+Kinnaur,2024,5,"High-altitude, high-risk"
+Kinnaur,2024,6,"High-altitude, high-risk"
+Kinnaur,2024,7,"High-altitude, high-risk"
+Kinnaur,2024,8,"High-altitude, high-risk"
+Kinnaur,2024,9,"High-altitude, high-risk"
+Kinnaur,2024,10,"High-altitude, high-risk"
+Kinnaur,2024,11,"High-altitude, high-risk"
+Kinnaur,2024,12,Bad-weather low season
+Kullu,2023,1,Peak-season congestion
+Kullu,2023,2,Peak-season congestion
+Kullu,2023,3,Peak-season congestion
+Kullu,2023,4,Peak-season congestion
+Kullu,2023,5,Peak-season congestion
+Kullu,2023,6,Peak-season congestion
+Kullu,2023,7,Bad-weather low season
+Kullu,2023,8,Bad-weather low season
+Kullu,2023,9,Peak-season congestion
+Kullu,2023,10,Peak-season congestion
+Kullu,2023,11,Peak-season congestion
+Kullu,2023,12,Peak-season congestion
+Kullu,2024,1,Peak-season congestion
+Kullu,2024,2,Peak-season congestion
+Kullu,2024,3,Peak-season congestion
+Kullu,2024,4,Peak-season congestion
+Kullu,2024,5,Peak-season congestion
+Kullu,2024,6,Peak-season congestion
+Kullu,2024,7,Peak-season congestion
+Kullu,2024,8,Bad-weather low season
+Kullu,2024,9,Peak-season congestion
+Kullu,2024,10,Peak-season congestion
+Kullu,2024,11,Peak-season congestion
+Kullu,2024,12,Peak-season congestion
+Lahaul & Spiti,2023,1,Bad-weather low season
+Lahaul & Spiti,2023,2,Bad-weather low season
+Lahaul & Spiti,2023,3,"High-altitude, high-risk"
+Lahaul & Spiti,2023,4,"High-altitude, high-risk"
+Lahaul & Spiti,2023,5,"High-altitude, high-risk"
+Lahaul & Spiti,2023,6,"High-altitude, high-risk"
+Lahaul & Spiti,2023,7,"High-altitude, high-risk"
+Lahaul & Spiti,2023,8,"High-altitude, high-risk"
+Lahaul & Spiti,2023,9,"High-altitude, high-risk"
+Lahaul & Spiti,2023,10,"High-altitude, high-risk"
+Lahaul & Spiti,2023,11,"High-altitude, high-risk"
+Lahaul & Spiti,2023,12,"High-altitude, high-risk"
+Lahaul & Spiti,2024,1,Bad-weather low season
+Lahaul & Spiti,2024,2,Bad-weather low season
+Lahaul & Spiti,2024,3,"High-altitude, high-risk"
+Lahaul & Spiti,2024,4,"High-altitude, high-risk"
+Lahaul & Spiti,2024,5,"High-altitude, high-risk"
+Lahaul & Spiti,2024,6,"High-altitude, high-risk"
+Lahaul & Spiti,2024,7,"High-altitude, high-risk"
+Lahaul & Spiti,2024,8,"High-altitude, high-risk"
+Lahaul & Spiti,2024,9,"High-altitude, high-risk"
+Lahaul & Spiti,2024,10,"High-altitude, high-risk"
+Lahaul & Spiti,2024,11,"High-altitude, high-risk"
+Lahaul & Spiti,2024,12,"High-altitude, high-risk"
+Mandi,2023,1,Peak-season congestion
+Mandi,2023,2,Peak-season congestion
+Mandi,2023,3,Peak-season congestion
+Mandi,2023,4,Peak-season congestion
+Mandi,2023,5,Peak-season congestion
+Mandi,2023,6,Peak-season congestion
+Mandi,2023,7,Bad-weather low season
+Mandi,2023,8,Bad-weather low season
+Mandi,2023,9,Peak-season congestion
+Mandi,2023,10,Peak-season congestion
+Mandi,2023,11,Peak-season congestion
+Mandi,2023,12,Peak-season congestion
+Mandi,2024,1,Peak-season congestion
+Mandi,2024,2,Peak-season congestion
+Mandi,2024,3,Peak-season congestion
+Mandi,2024,4,Peak-season congestion
+Mandi,2024,5,Peak-season congestion
+Mandi,2024,6,Peak-season congestion
+Mandi,2024,7,Bad-weather low season
+Mandi,2024,8,Bad-weather low season
+Mandi,2024,9,Peak-season congestion
+Mandi,2024,10,Peak-season congestion
+Mandi,2024,11,Peak-season congestion
+Mandi,2024,12,Peak-season congestion
+Shimla,2023,1,Peak-season congestion
+Shimla,2023,2,Peak-season congestion
+Shimla,2023,3,Peak-season congestion
+Shimla,2023,4,Peak-season congestion
+Shimla,2023,5,Peak-season congestion
+Shimla,2023,6,Peak-season congestion
+Shimla,2023,7,Bad-weather low season
+Shimla,2023,8,Bad-weather low season
+Shimla,2023,9,Peak-season congestion
+Shimla,2023,10,Peak-season congestion
+Shimla,2023,11,Peak-season congestion
+Shimla,2023,12,Peak-season congestion
+Shimla,2024,1,Peak-season congestion
+Shimla,2024,2,Peak-season congestion
+Shimla,2024,3,Peak-season congestion
+Shimla,2024,4,Peak-season congestion
+Shimla,2024,5,Peak-season congestion
+Shimla,2024,6,Peak-season congestion
+Shimla,2024,7,Bad-weather low season
+Shimla,2024,8,Bad-weather low season
+Shimla,2024,9,Peak-season congestion
+Shimla,2024,10,Peak-season congestion
+Shimla,2024,11,Peak-season congestion
+Shimla,2024,12,Peak-season congestion
+Sirmaur,2023,1,Pilgrimage plains
+Sirmaur,2023,2,Pilgrimage plains
+Sirmaur,2023,3,Pilgrimage plains
+Sirmaur,2023,4,Peak-season congestion
+Sirmaur,2023,5,Peak-season congestion
+Sirmaur,2023,6,Peak-season congestion
+Sirmaur,2023,7,Bad-weather low season
+Sirmaur,2023,8,Bad-weather low season
+Sirmaur,2023,9,Pilgrimage plains
+Sirmaur,2023,10,Peak-season congestion
+Sirmaur,2023,11,Pilgrimage plains
+Sirmaur,2023,12,Pilgrimage plains
+Sirmaur,2024,1,Pilgrimage plains
+Sirmaur,2024,2,Pilgrimage plains
+Sirmaur,2024,3,Pilgrimage plains
+Sirmaur,2024,4,Peak-season congestion
+Sirmaur,2024,5,Peak-season congestion
+Sirmaur,2024,6,Peak-season congestion
+Sirmaur,2024,7,Bad-weather low season
+Sirmaur,2024,8,Bad-weather low season
+Sirmaur,2024,9,Pilgrimage plains
+Sirmaur,2024,10,Peak-season congestion
+Sirmaur,2024,11,Pilgrimage plains
+Sirmaur,2024,12,Pilgrimage plains
+Solan,2023,1,Peak-season congestion
+Solan,2023,2,Peak-season congestion
+Solan,2023,3,Peak-season congestion
+Solan,2023,4,Peak-season congestion
+Solan,2023,5,Peak-season congestion
+Solan,2023,6,Peak-season congestion
+Solan,2023,7,Peak-season congestion
+Solan,2023,8,Bad-weather low season
+Solan,2023,9,Peak-season congestion
+Solan,2023,10,Peak-season congestion
+Solan,2023,11,Peak-season congestion
+Solan,2023,12,Peak-season congestion
+Solan,2024,1,Peak-season congestion
+Solan,2024,2,Peak-season congestion
+Solan,2024,3,Peak-season congestion
+Solan,2024,4,Peak-season congestion
+Solan,2024,5,Peak-season congestion
+Solan,2024,6,Peak-season congestion
+Solan,2024,7,Peak-season congestion
+Solan,2024,8,Peak-season congestion
+Solan,2024,9,Peak-season congestion
+Solan,2024,10,Peak-season congestion
+Solan,2024,11,Peak-season congestion
+Solan,2024,12,Peak-season congestion
+Una,2023,1,Pilgrimage plains
+Una,2023,2,Pilgrimage plains
+Una,2023,3,Pilgrimage plains
+Una,2023,4,Pilgrimage plains
+Una,2023,5,Pilgrimage plains
+Una,2023,6,Pilgrimage plains
+Una,2023,7,Bad-weather low season
+Una,2023,8,Pilgrimage plains
+Una,2023,9,Pilgrimage plains
+Una,2023,10,Pilgrimage plains
+Una,2023,11,Pilgrimage plains
+Una,2023,12,Pilgrimage plains
+Una,2024,1,Pilgrimage plains
+Una,2024,2,Pilgrimage plains
+Una,2024,3,Pilgrimage plains
+Una,2024,4,Pilgrimage plains
+Una,2024,5,Pilgrimage plains
+Una,2024,6,Pilgrimage plains
+Una,2024,7,Pilgrimage plains
+Una,2024,8,Pilgrimage plains
+Una,2024,9,Pilgrimage plains
+Una,2024,10,Pilgrimage plains
+Una,2024,11,Pilgrimage plains
+Una,2024,12,Pilgrimage plains

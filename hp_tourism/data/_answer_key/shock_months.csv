@@ -1,0 +1,22 @@
+year,month,district,multiplier
+2023,7,Kullu,0.12
+2023,7,Mandi,0.2
+2023,7,Shimla,0.3
+2023,7,Solan,0.4
+2023,7,Chamba,0.35
+2023,7,Kinnaur,0.25
+2023,7,Lahaul & Spiti,0.3
+2023,7,Kangra,0.55
+2023,7,Sirmaur,0.5
+2023,8,Kullu,0.25
+2023,8,Mandi,0.3
+2023,8,Shimla,0.35
+2023,8,Solan,0.45
+2023,8,Chamba,0.45
+2023,8,Kinnaur,0.4
+2023,8,Lahaul & Spiti,0.45
+2023,8,Kangra,0.6
+2023,8,Sirmaur,0.6
+2024,8,Kullu,0.8
+2024,8,Mandi,0.8
+2024,8,Shimla,0.85
